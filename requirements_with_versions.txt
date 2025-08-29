@@ -1,0 +1,12 @@
+chainlit==2.7.2
+loguru==0.7.3
+funasr==1.2.7
+faster_whisper==1.2.0
+numpy<=1.26.4
+modelscope==1.29.1
+torchaudio==2.2.2
+psycopg2-binary==2.9.10
+flask==2.3.3
+flask-cors==4.0.0
+python-multipart==0.0.20
+flask[async]

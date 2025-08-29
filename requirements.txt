@@ -1,0 +1,13 @@
+chainlit
+werkzeug
+funasr
+faster_whisper
+numpy<=1.26.4
+modelscope
+torchaudio
+psycopg2-binary
+flask==2.3.3
+flask-cors
+python-multipart
+flask[async]
+requests
